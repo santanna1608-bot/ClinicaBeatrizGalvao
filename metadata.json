@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Dra. Gizele Cabral",
+  "description": "Especialista em Harmonização Facial, Terapia Capilar e Estética Avançada em Botafogo, RJ. Realce sua beleza natural com excelência e cuidado personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
