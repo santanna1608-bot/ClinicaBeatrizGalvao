@@ -43,7 +43,7 @@ export default function PrivacyPolicyModal({ isOpen, onClose }: PrivacyPolicyMod
             {/* Content */}
             <div className="p-8 md:p-10 overflow-y-auto text-stone-600 font-medium leading-relaxed prose prose-stone max-w-none">
               <p className="mb-6">
-                Sua privacidade é importante para nós. É política da Dra. Gizele Cabral respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site Clínica Dra. Gizele Cabral.
+                Sua privacidade é importante para nós. É política da Dra. Beatriz Galvão respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site Clínica Dra. Beatriz Galvão.
               </p>
 
               <h3 className="text-stone-800 font-serif text-xl mt-8 mb-4">1. Coleta de Dados</h3>

@@ -5,8 +5,8 @@ import { motion } from 'motion/react';
 
 const galleryImages = [
   {
-    url: "https://lh3.googleusercontent.com/p/AF1QipPjTL5lpNtwjpCypEKP0tF3jzlUq05hJ-2eLY7a=s680-w680-h510-rw",
-    alt: "Clínica Dra. Gizele Cabral - Ambiente 1",
+    url: "/gallery-dra-beatriz.png",
+    alt: "Clínica Dra. Beatriz Galvão - Ambiente 1",
     large: true
   },
   {

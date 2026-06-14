@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Dra. Beatriz Galvão | Harmonização & Terapia Capilar</title>
+  <meta name="description" content="Referência em Harmonização Facial e Terapia Capilar no Rio de Janeiro. Tratamentos personalizados com Ultraformer MPT e Lavieen em Botafogo.">
+  <meta name="keywords" content="Harmonização Facial Botafogo, Terapia Capilar RJ, Clínica Estética Rio de Janeiro, Ultraformer MPT Botafogo, Lavieen RJ">
+  <link rel="icon" href="https://lh3.googleusercontent.com/d/1ZTM3vPXqxo5lTO9GkgulBODKY93yslkh">
+
+  <!-- Tailwind CSS v4 Play CDN -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-brand: #D7AB96;
+      --color-brand-hover: #c99881;
+      --color-brand-light: #FEF9F6;
+      --font-sans: 'Inter', sans-serif;
+      --font-serif: 'Cormorant Garamond', serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: #333333;
+      background-color: #FDFBF9;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif {
+      font-family: var(--font-serif);
+    }
+    
+    .bg-brand {
+      background-color: var(--color-brand);
+    }
+    
+    .text-brand {
+      color: var(--color-brand);
+    }
+    
+    .border-brand {
+      border-color: var(--color-brand);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDFBF9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D7AB96;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #c99881;
+    }
+  </style>
+</head>
+<body class="selection:bg-[#D7AB96]/20 selection:text-[#D7AB96]">
+
+  <!-- HEADER -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 h-20 flex items-center bg-transparent">
+    <div class="container mx-auto px-4 md:px-12 flex justify-between items-center relative">
+      <div class="flex items-center gap-6">
+        <a href="#" class="flex items-center gap-3">
+          <div class="relative w-12 h-12 flex-shrink-0 group cursor-pointer">
+            <div class="absolute inset-0 bg-[#D7AB96] rounded-full opacity-50"></div>
+            <img id="logo-img" src="https://lh3.googleusercontent.com/d/1ZTM3vPXqxo5lTO9GkgulBODKY93yslkh" alt="Dra. Beatriz Galvão Icon" class="w-full h-full object-cover rounded-full border-2 border-[#D7AB96]/20">
+            <button id="edit-logo-btn" class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center rounded-full transition-opacity text-white text-[8px] font-bold uppercase">
+              EDITAR
+            </button>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif font-semibold text-xl tracking-tight text-[#1A1A1A] leading-none">
+              Dra. Beatriz Galvão
+            </span>
+            <span class="text-[8px] font-bold tracking-[0.2em] uppercase text-[#D7AB96] mt-1.5 opacity-80">
+              ESTÉTICA & TRICOLOGIA
+            </span>
+          </div>
+        </a>
+
+        <!-- Edit Logo Panel -->
+        <div id="logo-edit-panel" class="hidden absolute left-12 top-full mt-2 bg-white p-3 rounded-xl shadow-2xl border border-stone-100 z-[60] w-64">
+          <label class="block text-[9px] font-bold text-stone-400 uppercase tracking-widest mb-2">Cole o link da logo</label>
+          <input id="logo-url-input" type="text" value="https://lh3.googleusercontent.com/d/1ZTM3vPXqxo5lTO9GkgulBODKY93yslkh" placeholder="Insira a URL da imagem..." class="w-full text-xs p-2 border border-stone-100 rounded-lg focus:ring-1 focus:ring-[#D7AB96] outline-none mb-2">
+          <button id="save-logo-btn" class="w-full bg-[#D7AB96] text-white text-[10px] font-bold py-1.5 rounded-lg hover:bg-[#c99881] transition-colors">
+            SALVAR
+          </button>
+        </div>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8 lg:gap-12">
+        <div class="flex items-center gap-8 lg:gap-10">
+          <a href="#sobre" class="text-[13px] font-medium text-[#555555] hover:text-[#D7AB96] transition-colors">Sobre</a>
+          <a href="#servicos" class="text-[13px] font-medium text-[#555555] hover:text-[#D7AB96] transition-colors">Serviços</a>
+          <a href="#depoimentos" class="text-[13px] font-medium text-[#555555] hover:text-[#D7AB96] transition-colors">Depoimentos</a>
+          <a href="#galeria" class="text-[13px] font-medium text-[#555555] hover:text-[#D7AB96] transition-colors">Galeria</a>
+          <a href="#contato" class="text-[13px] font-medium text-[#555555] hover:text-[#D7AB96] transition-colors">Contato</a>
+        </div>
+        <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="bg-[#D7AB96] hover:bg-[#c99881] text-white px-8 py-3.5 rounded-full text-[13px] font-bold transition-all shadow-lg shadow-[#D7AB96]/20">
+          Agende sua Consulta
+        </a>
+      </nav>
+
+      <!-- Mobile Toggle -->
+      <button id="menu-toggle" class="md:hidden p-2 text-stone-900 focus:outline-none" aria-label="Toggle Menu">
+        <i data-lucide="menu" size="24"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-white border-t border-stone-100 shadow-xl md:hidden overflow-hidden">
+      <div class="flex flex-col p-6 gap-4">
+        <a href="#sobre" class="mobile-link text-lg font-medium text-stone-600 hover:text-[#D7AB96] transition-colors">Sobre Nós</a>
+        <a href="#servicos" class="mobile-link text-lg font-medium text-stone-600 hover:text-[#D7AB96] transition-colors">Serviços</a>
+        <a href="#depoimentos" class="mobile-link text-lg font-medium text-stone-600 hover:text-[#D7AB96] transition-colors">Depoimentos</a>
+        <a href="#galeria" class="mobile-link text-lg font-medium text-stone-600 hover:text-[#D7AB96] transition-colors">A Clínica</a>
+        <a href="#contato" class="mobile-link text-lg font-medium text-stone-600 hover:text-[#D7AB96] transition-colors">Contato</a>
+        <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="bg-[#D7AB96] text-white p-4 rounded-xl text-center font-bold shadow-lg shadow-[#D7AB96]/20 mt-2">
+          Agende sua Consulta
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+    <div class="container mx-auto px-4 md:px-12 grid lg:grid-cols-[1.1fr_1fr] gap-12 items-stretch">
+      <div class="max-w-2xl flex flex-col justify-center">
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 bg-white rounded-full border border-stone-100 shadow-sm text-stone-400 text-[9px] font-bold tracking-[0.15em] uppercase mb-10 self-start">
+          <div class="flex items-center gap-1">
+            <i data-lucide="sparkles" class="w-2.5 h-2.5 text-[#D7AB96] fill-[#D7AB96]"></i>
+          </div>
+          O MELHOR DA HARMONIZAÇÃO EM BOTAFOGO
+        </div>
+        
+        <h1 id="hero-title" class="text-[3.8rem] md:text-[5.5rem] leading-[0.95] font-serif font-bold text-[#1A1A1A] mb-10 tracking-tight">
+          Clínica Dra.<br />
+          Beatriz Galvão:<br />
+          <span class="italic font-medium text-[#D7AB96] block mt-2 relative">
+            <span class="relative inline-block pb-0.5">
+              Harmonização &
+              <div class="absolute bottom-0 left-0 w-full h-[1px] bg-[#D7AB96]/60"></div>
+            </span>
+            <br />
+            <span class="relative inline-block mt-2 pb-0.5">
+              Terapia Capilar
+              <div class="absolute bottom-0 left-0 w-full h-[1px] bg-[#D7AB96]/60"></div>
+            </span>
+          </span>
+        </h1>
+        
+        <p class="text-[15px] md:text-lg text-stone-500/80 mb-12 max-w-sm md:max-w-lg leading-relaxed font-medium">
+          Realce sua beleza natural com excelência, inovação e cuidado personalizado no coração de Botafogo. Especialistas em resultados sutis que transformam sua autoestima.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row items-center gap-4">
+          <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="bg-[#D7AB96] hover:bg-[#c99881] text-white px-10 py-5 rounded-full text-[13px] font-bold transition-all flex items-center justify-center gap-3 w-full sm:w-auto shadow-lg shadow-[#D7AB96]/20">
+            Agende sua Avaliação Gratuita
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#servicos" class="bg-white hover:bg-stone-50 text-stone-800 border border-stone-100 px-10 py-5 rounded-full text-[13px] font-bold transition-all w-full sm:w-auto text-center shadow-sm">
+            Nossos Serviços
+          </a>
+        </div>
+      </div>
+
+      <div class="relative min-h-[500px]">
+        <div class="relative h-full rounded-[60px] overflow-hidden shadow-2xl border-[16px] border-white ring-1 ring-stone-100 min-h-[500px]">
+          <img src="public/hero-dra-beatriz.png" alt="Dra. Beatriz Galvão" class="w-full h-full object-cover">
+        </div>
+
+        <div class="absolute -bottom-10 -left-10 bg-white/70 backdrop-blur-xl p-10 rounded-[32px] border border-white/50 shadow-2xl z-10 hidden md:block w-72">
+          <span class="text-4xl font-serif text-stone-900 leading-none mb-1 block">5+</span>
+          <span class="text-[9px] font-bold text-stone-400 uppercase tracking-[0.3em] leading-relaxed">
+            ANOS TRANSFORMANDO VIDAS
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-32 bg-white">
+    <div class="container mx-auto px-4 md:px-12">
+      <div class="grid lg:grid-cols-2 gap-20 items-stretch">
+        <div class="group relative flex flex-col h-full">
+          <div class="relative rounded-[40px] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.15)] flex-grow border-8 border-white ring-1 ring-stone-100 min-h-[500px]">
+            <img src="public/about-dra-beatriz.png" alt="Experiência Clínica Dra. Beatriz Galvão" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          </div>
+          
+          <div class="absolute top-10 -right-8 bg-white/90 backdrop-blur-md px-6 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 border border-white/50 z-20">
+            <div class="w-1.5 h-1.5 bg-[#4ADE80] rounded-full shadow-[0_0_8px_rgba(74,222,128,0.5)]"></div>
+            <span class="text-[9px] font-bold tracking-[0.15em] text-stone-900 uppercase whitespace-nowrap">BOTAFOGO PREMIUM</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-center">
+          <span class="text-[#D7AB96] text-[11px] font-bold uppercase tracking-[0.3em] mb-6 block">EQUIPE DE ESPECIALISTAS</span>
+          <h2 class="text-[2.75rem] leading-[1.1] font-serif font-light text-stone-900 mb-10 tracking-tight">
+            Beleza Natural &<br>Excelência Médica
+          </h2>
+          
+          <div class="space-y-10 text-stone-500 leading-relaxed max-w-xl">
+            <p class="text-base font-medium text-stone-500/80">
+              Nossa missão é realçar sua beleza natural através de tratamentos estéticos avançados e personalizados. Na clínica da Dra. Beatriz Galvão, entendemos que o autocuidado é o primeiro passo para o bem-estar e a elevação da autoestima.
+            </p>
+            
+            <div class="p-10 md:p-12 bg-[#FEF9F6] rounded-[32px] border-l-[4px] border-[#D7AB96] relative shadow-sm">
+              <p class="text-stone-800 text-xl font-serif italic leading-relaxed mb-6 block">
+                &quot;Trabalhamos com o que há de mais moderno na estética, mas nosso maior diferencial é o olhar humano e cuidadoso para cada detalhe.&quot;
+              </p>
+              <cite class="not-italic text-[10px] font-bold uppercase tracking-[0.25em] text-stone-400 block">— DRA. BEATRIZ GALVÃO</cite>
+            </div>
+
+            <p class="text-base font-medium text-stone-500/80">
+              Localizada no coração de Botafogo, oferecemos um ambiente exclusivo e seguro para procedimentos de Harmonização Facial, Terapia Capilar e tecnologias de ponta como <strong>Ultraformer MPT e Lavieen</strong>.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 pt-2">
+              <div class="flex items-center gap-4">
+                <div class="w-7 h-7 rounded-full bg-[#FEF9F6] flex items-center justify-center shrink-0 border border-[#D7AB96]/10">
+                  <i data-lucide="check" class="text-[#D7AB96] w-3 h-3" stroke-width="3"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700 tracking-tight leading-tight">Excelência técnica e inovação</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-7 h-7 rounded-full bg-[#FEF9F6] flex items-center justify-center shrink-0 border border-[#D7AB96]/10">
+                  <i data-lucide="check" class="text-[#D7AB96] w-3 h-3" stroke-width="3"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700 tracking-tight leading-tight">Cuidado humanizado e acolhedor</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-7 h-7 rounded-full bg-[#FEF9F6] flex items-center justify-center shrink-0 border border-[#D7AB96]/10">
+                  <i data-lucide="check" class="text-[#D7AB96] w-3 h-3" stroke-width="3"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700 tracking-tight leading-tight">Resultados sutis e naturais</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-7 h-7 rounded-full bg-[#FEF9F6] flex items-center justify-center shrink-0 border border-[#D7AB96]/10">
+                  <i data-lucide="check" class="text-[#D7AB96] w-3 h-3" stroke-width="3"></i>
+                </div>
+                <span class="text-xs font-bold text-stone-700 tracking-tight leading-tight">Ética e transparência total</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="py-32 bg-[#FDFBF9]">
+    <div class="container mx-auto px-4 md:px-12 text-center">
+      <h2 class="text-4xl md:text-6xl font-serif font-semibold text-stone-900 mb-8 tracking-tight">
+        Nossos Serviços: Tecnologia<br />
+        <span class="font-serif italic text-stone-900">&</span> Cuidado de Ponta
+      </h2>
+      <p class="text-stone-400 text-sm md:text-base max-w-xl mx-auto mb-20 leading-relaxed tracking-wide">
+        Combinamos ciência médica e tecnologia state-of-the-art para entregar resultados que respeitam sua identidade e beleza individual.
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="sparkles" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Harmonização Facial</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            Protocolos artísticos com preenchedores e bioestimuladores para equilibrar volumes e realçar contornos com extrema naturalidade.
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="scissors" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Terapia Capilar</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            Tratamento avançado para queda capilar e saúde do couro cabeludo, unindo diagnósticos precisos e tecnologias exclusivas.
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="zap" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Ultraformer MPT</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            O ultrassom mais moderno do mundo para lifting facial sem cortes, firmeza da pele e redução de gordura localizada.
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="star" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Lavieen (BB Laser)</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            Laser de Thulium que uniformiza o tom da pele, trata poros e proporciona brilho imediato com efeito "pele de porcelana".
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="heart" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Estética Corporal</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            Programas personalizados para gordura localizada, flacidez e celulite, integrando tecnologias e cuidados manuais.
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-2xl hover:-translate-y-2.5 transition-all duration-500 group flex flex-col text-left">
+          <div class="w-12 h-12 bg-[#FEF9F6] text-[#D7AB96] group-hover:bg-[#D7AB96] group-hover:text-white rounded-xl flex items-center justify-center mb-8 transition-all duration-300 shadow-sm">
+            <i data-lucide="user-round" size="20" stroke-width="1.5"></i>
+          </div>
+          <h4 class="text-xl font-sans font-bold text-stone-900 mb-4 tracking-tight leading-tight">Bioestimuladores</h4>
+          <p class="text-stone-400 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            Tratamentos que estimulam a produção endógena de colágeno, devolvendo firmeza e luminosidade à pele de forma duradoura.
+          </p>
+          <a href="https://wa.me/5521999999999" target="_blank" class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D7AB96] hover:opacity-80 transition-opacity inline-flex items-center gap-2">
+            SABER MAIS <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="py-32 bg-white">
+    <div class="container mx-auto px-4 md:px-12 text-center">
+      <h2 class="text-4xl md:text-5xl font-serif font-semibold text-stone-900 mb-8 tracking-tight">
+        Um Refúgio de Bem-estar<br />em Botafogo
+      </h2>
+      <p class="text-stone-400 text-sm md:text-base max-w-xl mx-auto mb-20 leading-relaxed tracking-wide font-medium">
+        Nossa clínica foi projetada para oferecer o máximo conforto e exclusividade. Um ambiente acolhedor com vista privilegiada para tornar seu momento de cuidado inspirador.
+      </p>
+
+      <div class="grid lg:grid-cols-2 gap-6 md:gap-8 select-none items-start">
+        <div class="relative aspect-[4/3] lg:aspect-[1/1.1] rounded-[24px] md:rounded-[40px] overflow-hidden shadow-2xl border-4 border-white ring-1 ring-stone-100 group">
+           <img src="public/gallery-dra-beatriz.png" alt="Clínica Dra. Beatriz Galvão - Ambiente 1" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 md:gap-6">
+          <div class="relative aspect-square rounded-[16px] md:rounded-[32px] overflow-hidden shadow-xl border-4 border-white ring-1 ring-stone-100 group">
+             <img src="https://lh3.googleusercontent.com/p/AF1QipOL4lyOGNGpXpxMEHDXUMZSfJSTmIXpeYextiM4=w1366-h645-k-no" alt="Ambiente 2" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          </div>
+          <div class="relative aspect-square rounded-[16px] md:rounded-[32px] overflow-hidden shadow-xl border-4 border-white ring-1 ring-stone-100 group">
+             <img src="https://lh3.googleusercontent.com/p/AF1QipM6tYgcI703wivLdfKO3UbHKbi-yDpSfKQpe2EB=w1366-h645-k-no" alt="Ambiente 3" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          </div>
+          <div class="relative aspect-square rounded-[16px] md:rounded-[32px] overflow-hidden shadow-xl border-4 border-white ring-1 ring-stone-100 group">
+             <img src="https://lh3.googleusercontent.com/p/AF1QipMOvDCOVyhGCGQKFpBwqyXU88Id0b_Yss9utEvA=w1366-h645-k-no" alt="Ambiente 4" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          </div>
+          <div class="relative aspect-square rounded-[16px] md:rounded-[32px] overflow-hidden shadow-xl border-4 border-white ring-1 ring-stone-100 group">
+             <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEOqej5PGu317wz4lZFQ1ukz0_aVsQilXMK4kyDtvDdM4LJZIOpcPEL1Gx-tCVcxQPhug-pCJNrDwgz64BCg1XJFv-QZD4OlK40YvgmFqjdAA7KPmoICTNAl5Qtffqmct8klc5vEA=w1366-h645-k-no" alt="Ambiente 5" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-20 text-[9px] font-bold uppercase tracking-[0.35em] text-stone-300">
+        AMBIENTE ACOLHEDOR • EXCLUSIVIDADE • SEGURANÇA
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="depoimentos" class="py-32 bg-white">
+    <div class="container mx-auto px-4 md:px-12 text-center">
+      <h2 class="text-4xl md:text-5xl font-serif font-semibold text-stone-900 mb-8 tracking-tight">O Que Nossos Clientes Dizem</h2>
+      <div class="flex flex-col items-center gap-2 mb-20">
+        <div class="flex justify-center gap-1">
+          <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-3 h-3"></i>
+          <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-3 h-3"></i>
+          <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-3 h-3"></i>
+          <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-3 h-3"></i>
+          <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-3 h-3"></i>
+        </div>
+        <p class="text-[9px] font-bold uppercase tracking-[0.3em] text-stone-300">AVALIAÇÕES REAIS DO GOOGLE</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Testimonial 1 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Beatriz já cuida do meu rostinho há mais de 5 anos e eu confio demais no trabalho dela! O resultado sempre fica delicado e natural e o atendimento dela é impecável, sem falar na clínica que é um ambiente acolhedor e tem uma vista linda!&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjV-zswviDSk4krfmO6m7OBDEMwAO9lbTNEgwynYQq_3ZYPXFhAa=w36-h36-p-rp-mo-br100" alt="Anna Ribeiro" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Anna Ribeiro</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Beatriz se mostra muito competente e atualizada em relação a tudo que se presta a fazer, transmitindo segurança em suas sugestões e na forma como realiza os procedimentos. A conheci pela internet e retornei após a primeira vez para novos procedimento por ter gostado do seu trabalho.&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjX4FC0D1Ug2ddoeD_p0_ugk4s55TvShokdfC-smr4TW9KvcJCMa=w36-h36-p-rp-mo-ba2-br100" alt="Jéssica Dadalto" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Jéssica Dadalto</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Dra Beatriz estou muito feliz com os resultados. Quero parabeniza-lá pela sua delicadeza, competência, e esse dom de esculpir a beleza com essas mãos de fadas. Me sentir super confortável com zero de dor. Melhor profissional que fui até hoje.&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjXGkq41B_nE-peKG6K3hf7QLzmSfDgchVpGjeRHC5kLo3gFZBgQ=w36-h36-p-rp-mo-br100" alt="Fatima Oliveira" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Fatima Oliveira</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Minha experiência com a Dra Beatriz, foi a melhor possível. Encontrei ela pela internet, mas me senti segura em suas mãos! O procedimento com Ultraformer MPT, correu maravilhosamente bem, suas mãos, são incrivelmente precisas.&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjWyE0lyjWLdhQdjV89SB0Rt7lFPdoU5bRZHJv6SsH8_OS-GB1WW=w36-h36-p-rp-mo-br100" alt="Adélia Márcia Jorge" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Adélia Márcia Jorge</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 5 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Desde o primeiro momento, recebi um atendimento impecável. Doutora Beatriz tirou todas as minhas dúvidas e recebi toda a assistência necessária. No dia em que realizei o procedimento estético, não foi diferente. Indico de olhos fechados!&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjXqbjSRcA_rAagJawhHGrmNsOOkQIa7eaWgAogGMt1qcSFqd18N=w36-h36-p-rp-mo-br100" alt="Ellen Andrade" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Ellen Andrade</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 6 -->
+        <div class="bg-white p-10 md:p-12 rounded-[24px] border border-stone-50 shadow-sm hover:shadow-xl transition-all flex flex-col text-left">
+          <div class="flex gap-1 mb-8">
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+            <i data-lucide="star" fill="#D7AB96" class="text-[#D7AB96] w-2.5 h-2.5"></i>
+          </div>
+          <p class="text-stone-500 text-[13px] leading-relaxed mb-10 flex-grow font-medium">
+            &quot;Estou muito satisfeito com o resultado obtido no tratamento capilar que realizei com dra Beatriz. Tudo muito organizado, atendimento impecável, consultório confortável, e o melhor de tudo, o resultado obtido. Super recomendo!&quot;
+          </p>
+          <div class="flex items-center gap-4 mt-auto">
+            <div class="relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/a-/ALV-UjXenTX38CNPMG6rNm1YX4utt2tbwUf4MuOwAfCD77MCWp4uhhdX9w=w36-h36-p-rp-mo-ba3-br100" alt="Vinicius Saviano" class="w-10 h-10 rounded-full object-cover">
+            </div>
+            <div>
+              <h4 class="font-bold text-stone-900 text-xs tracking-tight">Vinicius Saviano</h4>
+              <p class="text-[8px] text-stone-300 font-bold uppercase tracking-[0.1em] mt-0.5">AVALIAÇÃO VERIFICADA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-24 bg-[#FDFBF9]">
+    <div class="container mx-auto px-4 md:px-12">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="font-serif italic text-4xl md:text-5xl text-[#2D2D2D] mb-6 tracking-tight">Perguntas Frequentes</h2>
+          <p class="text-[#666666] font-medium leading-relaxed">Tire suas principais dúvidas sobre nossos atendimentos e procedimentos.</p>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Item 1 -->
+          <div class="border-b border-[#D7AB96]/20 last:border-0 faq-item">
+            <button class="faq-btn w-full py-6 flex justify-between items-center text-left hover:text-[#D7AB96] transition-colors group">
+              <span class="text-lg font-serif italic text-[#2D2D2D] group-hover:text-[#D7AB96] transition-colors">Como funciona a primeira consulta?</span>
+              <span class="flex-shrink-0 ml-4 faq-icon">
+                <i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>
+              </span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="pb-6 text-[#666666] font-medium leading-relaxed">
+                A primeira consulta é o momento da avaliação detalhada. Realizamos uma análise facial completa e capilar (se necessário), discutimos seus objetivos e elaboramos um plano de tratamento personalizado, priorizando resultados naturais e seguros.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="border-b border-[#D7AB96]/20 last:border-0 faq-item">
+            <button class="faq-btn w-full py-6 flex justify-between items-center text-left hover:text-[#D7AB96] transition-colors group">
+              <span class="text-lg font-serif italic text-[#2D2D2D] group-hover:text-[#D7AB96] transition-colors">Quais são as formas de pagamento disponíveis?</span>
+              <span class="flex-shrink-0 ml-4 faq-icon">
+                <i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>
+              </span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="pb-6 text-[#666666] font-medium leading-relaxed">
+                Aceitamos diversas formas de pagamento, incluindo cartões de crédito (com opção de parcelamento), débito, PIX e transferência bancária. Consulte nossas condições especiais durante o agendamento.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="border-b border-[#D7AB96]/20 last:border-0 faq-item">
+            <button class="faq-btn w-full py-6 flex justify-between items-center text-left hover:text-[#D7AB96] transition-colors group">
+              <span class="text-lg font-serif italic text-[#2D2D2D] group-hover:text-[#D7AB96] transition-colors">Os procedimentos são dolorosos?</span>
+              <span class="flex-shrink-0 ml-4 faq-icon">
+                <i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>
+              </span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="pb-6 text-[#666666] font-medium leading-relaxed">
+                A maioria dos procedimentos é muito bem tolerada. Utilizamos anestésicos tópicos de alta eficácia e técnicas minimamente invasivas para garantir o máximo conforto durante toda a sessão.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="border-b border-[#D7AB96]/20 last:border-0 faq-item">
+            <button class="faq-btn w-full py-6 flex justify-between items-center text-left hover:text-[#D7AB96] transition-colors group">
+              <span class="text-lg font-serif italic text-[#2D2D2D] group-hover:text-[#D7AB96] transition-colors">Quanto tempo dura o efeito da Harmonização Facial?</span>
+              <span class="flex-shrink-0 ml-4 faq-icon">
+                <i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>
+              </span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="pb-6 text-[#666666] font-medium leading-relaxed">
+                A durabilidade varia conforme o procedimento e o organismo de cada paciente. Em média, preenchedores de ácido hialurônico duram de 12 a 18 meses, enquanto a toxina botulínica dura cerca de 4 a 6 meses.
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="border-b border-[#D7AB96]/20 last:border-0 faq-item">
+            <button class="faq-btn w-full py-6 flex justify-between items-center text-left hover:text-[#D7AB96] transition-colors group">
+              <span class="text-lg font-serif italic text-[#2D2D2D] group-hover:text-[#D7AB96] transition-colors">É necessário repouso após os tratamentos?</span>
+              <span class="flex-shrink-0 ml-4 faq-icon">
+                <i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>
+              </span>
+            </button>
+            <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="pb-6 text-[#666666] font-medium leading-relaxed">
+                Na maioria dos casos, o retorno às atividades cotidianas é imediato. Recomenda-se apenas evitar atividades físicas intensas e exposição solar direta nas primeiras 24 a 48 horas após alguns procedimentos específicos.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="py-32 bg-white">
+    <div class="container mx-auto px-4 md:px-12">
+      <div class="grid lg:grid-cols-[1.2fr_1fr] gap-20 items-stretch">
+        <div class="flex flex-col">
+          <h2 class="text-4xl md:text-5xl font-serif font-semibold text-stone-900 mb-16 tracking-tight leading-[1.1]">
+            Estamos Prontos<br />Para Te Atender
+          </h2>
+
+          <div class="grid sm:grid-cols-2 gap-x-12 gap-y-12 mb-16">
+            <div class="flex items-start gap-5">
+              <div class="shrink-0 w-10 h-10 bg-[#FEF9F6] rounded-full flex items-center justify-center">
+                <i data-lucide="map-pin" class="text-[#D7AB96] w-4.5 h-4.5"></i>
+              </div>
+              <div>
+                 <h4 class="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">LOCALIZAÇÃO</h4>
+                 <p class="text-stone-400 text-[13px] leading-relaxed font-medium">
+                   R. Voluntários da Pátria, 45<br />
+                   Botafogo, Rio de Janeiro - RJ, 22270-000
+                 </p>
+                 <div class="mt-4 inline-flex items-center gap-2 bg-stone-50 px-3 py-1.5 rounded-lg border border-stone-100">
+                    <span class="text-[8px] font-bold text-stone-300 uppercase tracking-widest">PLUS CODE: 2RX8+FQ BOTAFOGO</span>
+                 </div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5">
+              <div class="shrink-0 w-10 h-10 bg-[#FEF9F6] rounded-full flex items-center justify-center">
+                <i data-lucide="clock" class="text-[#D7AB96] w-4.5 h-4.5"></i>
+              </div>
+              <div>
+                 <h4 class="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">HORÁRIO</h4>
+                 <p class="text-stone-400 text-[13px] leading-relaxed font-medium">
+                   Segunda a Sexta: 10h às 19h<br />
+                   Sábado: 10h às 14h
+                 </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5">
+              <div class="shrink-0 w-10 h-10 bg-[#FEF9F6] rounded-full flex items-center justify-center">
+                <i data-lucide="phone" class="text-[#D7AB96] w-4.5 h-4.5"></i>
+              </div>
+              <div>
+                 <h4 class="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">CANAIS</h4>
+                 <p class="text-stone-400 text-[13px] leading-relaxed font-medium">
+                   WhatsApp: (21) 99999-9999<br />
+                   Instagram: @clinicabeatrizgalvao
+                 </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-5">
+              <div class="shrink-0 w-10 h-10 bg-[#FEF9F6] rounded-full flex items-center justify-center">
+                <i data-lucide="credit-card" class="text-[#D7AB96] w-4.5 h-4.5"></i>
+              </div>
+              <div>
+                 <h4 class="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">FACILIDADES</h4>
+                 <div class="space-y-2">
+                   <div class="text-stone-400 text-[11px] font-medium flex items-center gap-2">
+                      <div class="w-1 h-1 bg-stone-300 rounded-full"></div> Pagamento via NFC / Cartão
+                   </div>
+                   <div class="text-stone-400 text-[11px] font-medium flex items-center gap-2">
+                      <div class="w-1 h-1 bg-stone-300 rounded-full"></div> Estacionamento Coberto Gratuito
+                   </div>
+                 </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-[#D7AB96] to-[#c99881] hover:to-[#bc8b74] text-white flex items-center justify-center gap-3 w-full sm:w-[380px] py-6 rounded-2xl text-[13px] font-bold transition-all shadow-xl shadow-[#D7AB96]/20">
+            Solicitar Orçamento via WhatsApp
+            <i data-lucide="message-circle" class="w-4.5 h-4.5 fill-current"></i>
+          </a>
+          <p class="text-[9px] font-bold text-stone-300 uppercase tracking-[0.1em] mt-8">
+            * AGENDAMENTO PRÉVIO NECESSÁRIO
+          </p>
+        </div>
+
+        <div class="w-full h-full rounded-[48px] overflow-hidden shadow-2xl border-[12px] border-white relative ring-1 ring-stone-100/50 min-h-[500px]">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.8052952562207!2d-43.1930263!3d-22.9515568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997ff987a02c89%3A0xc023e1c667e69950!2sR.%20Volunt%C3%A1rios%20da%20P%C3%A1tria%2C%2045%20-%20Botafogo%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2022270-000!5e0!3m2!1spt-BR!2sbr!4v1716264456000!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="100%"
+            style="border: 0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Clínica Dra. Beatriz Galvão"
+            class="grayscale-[0.2] contrast-[1.1]"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#D7AB96] text-white py-24">
+    <div class="container mx-auto px-4 md:px-12 grid lg:grid-cols-3 gap-16 lg:gap-24">
+      <div>
+        <h3 class="font-serif italic font-medium text-3xl mb-8 tracking-tight">Dra. Beatriz Galvão</h3>
+        <p class="text-white/90 text-sm leading-relaxed mb-12 max-w-sm font-medium">
+          Especialista em Harmonização e Terapia Capilar com foco em resultados naturais e excelência tecnológica. Transformando vidas com arte e ciência no Rio de Janeiro.
+        </p>
+        <div class="flex gap-4">
+          <a href="https://www.facebook.com/drabeatrizgalvao" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/clinicabeatrizgalvao/" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm" aria-label="WhatsApp">
+            <i data-lucide="message-circle" size="20"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+         <h4 class="text-[11px] font-bold uppercase tracking-[0.2em] mb-12 text-white">NAVEGAÇÃO</h4>
+         <ul class="space-y-6 text-sm font-medium">
+           <li><a href="#sobre" class="hover:opacity-70 transition-opacity">Sobre Nós</a></li>
+           <li><a href="#servicos" class="hover:opacity-70 transition-opacity">Serviços</a></li>
+           <li><a href="#galeria" class="hover:opacity-70 transition-opacity">A Clínica</a></li>
+           <li><a href="#depoimentos" class="hover:opacity-70 transition-opacity">Depoimentos</a></li>
+         </ul>
+      </div>
+
+      <div>
+         <h4 class="text-[11px] font-bold uppercase tracking-[0.2em] mb-12 text-white">INFORMAÇÕES</h4>
+         <ul class="space-y-6 text-sm font-medium">
+           <li>
+             <button id="open-privacy-btn" class="hover:opacity-70 transition-opacity text-left cursor-pointer">
+               Política de Privacidade
+             </button>
+           </li>
+           <li>
+             <button id="open-terms-btn" class="hover:opacity-70 transition-opacity text-left cursor-pointer">
+               Termos de Uso
+             </button>
+           </li>
+         </ul>
+      </div>
+    </div>
+
+    <div class="container mx-auto px-4 md:px-12 mt-20 pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+         <p class="text-[9px] font-bold text-white/50 uppercase tracking-[0.15em]">
+            © <span id="current-year">2026</span> DRA. BEATRIZ GALVÃO. TODOS OS DIREITOS RESERVADOS.
+         </p>
+         <p class="text-[8px] font-bold text-white/40 uppercase tracking-[0.15em]">
+            DESENVOLVIDO POR LF7 MARKETING E AUTOMAÇÕES
+         </p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer" class="fixed bottom-8 right-8 z-50 bg-[#D7AB96] hover:bg-[#c99881] text-white w-16 h-16 rounded-full flex items-center justify-center border-4 border-white shadow-[0_12px_40px_-8px_rgba(215,171,150,0.5)] hover:scale-110 transition-all" aria-label="Fale Conosco no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fill-current text-white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+  </a>
+
+  <!-- PRIVACY POLICY MODAL -->
+  <div id="privacy-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+    <!-- Backdrop -->
+    <div id="privacy-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <!-- Modal content -->
+    <div class="relative w-full max-w-2xl max-h-[80vh] overflow-hidden bg-[#FDFBF9] rounded-2xl shadow-2xl z-[101] flex flex-col">
+      <div class="p-6 md:p-8 border-b border-stone-100 flex justify-between items-center bg-white">
+        <h2 class="font-serif italic font-medium text-2xl text-[#2D2D2D] tracking-tight">Política de Privacidade</h2>
+        <button id="close-privacy-btn" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-stone-50 transition-colors text-stone-400 hover:text-stone-600">
+          <i data-lucide="x" size="24"></i>
+        </button>
+      </div>
+      <div class="p-8 md:p-10 overflow-y-auto text-stone-600 font-medium leading-relaxed prose prose-stone max-w-none">
+        <p class="mb-6">
+          Sua privacidade é importante para nós. É política da Dra. Beatriz Galvão respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site Clínica Dra. Beatriz Galvão.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">1. Coleta de Dados</h3>
+        <p class="mb-4">
+          Solicitamos informações pessoais apenas quando realmente precisamos delas para lhe fornecer um serviço. Fazemo-lo por meios justos e legais, com o seu conhecimento e consentimento. Também informamos por que estamos coletando e como será usado.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">2. Uso de Informações</h3>
+        <p class="mb-4">
+          Não compartilhamos informações de identificação pessoal publicamente ou com terceiros, exceto quando exigido por lei. Retemos apenas as informações coletadas pelo tempo necessário para fornecer o serviço solicitado.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">3. Cookies</h3>
+        <p class="mb-4">
+          Utilizamos cookies para entender como você usa nosso site e para melhorar sua experiência. Os cookies são pequenos arquivos de texto salvos em seu computador que nos ajudam a analisar o tráfego da web.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">4. Segurança</h3>
+        <p class="mb-6">
+          Protegemos os dados armazenados dentro de meios comercialmente aceitáveis ​​para evitar perdas e roubos, bem como acesso, divulgação, cópia, uso ou modificação não autorizados.
+        </p>
+        <p class="text-stone-400 text-sm mt-10 italic">Última atualização: 21 de Maio de 2026.</p>
+      </div>
+      <div class="p-6 border-t border-stone-100 bg-stone-50/50 flex justify-end">
+        <button id="agree-privacy-btn" class="bg-[#D7AB96] text-white px-8 py-3 rounded-full text-sm font-bold shadow-lg shadow-[#D7AB96]/20 hover:bg-[#c99881] transition-all">
+          Entendi
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TERMS OF USE MODAL -->
+  <div id="terms-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+    <!-- Backdrop -->
+    <div id="terms-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <!-- Modal content -->
+    <div class="relative w-full max-w-2xl max-h-[80vh] overflow-hidden bg-[#FDFBF9] rounded-2xl shadow-2xl z-[101] flex flex-col">
+      <div class="p-6 md:p-8 border-b border-stone-100 flex justify-between items-center bg-white">
+        <h2 class="font-serif italic font-medium text-2xl text-[#2D2D2D] tracking-tight">Termos de Uso</h2>
+        <button id="close-terms-btn" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-stone-50 transition-colors text-stone-400 hover:text-stone-600">
+          <i data-lucide="x" size="24"></i>
+        </button>
+      </div>
+      <div class="p-8 md:p-10 overflow-y-auto text-stone-600 font-medium leading-relaxed prose prose-stone max-w-none">
+        <h3 class="text-stone-800 font-serif text-xl mb-4">1. Aceitação dos Termos</h3>
+        <p class="mb-4">
+          Ao acessar o site da Dra. Beatriz Galvão, você concorda em cumprir estes termos de serviço, todas as leis e regulamentos aplicáveis e concorda que é responsável pelo cumprimento de todas as leis locais aplicáveis.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">2. Uso de Licença</h3>
+        <p class="mb-4">
+          É concedida permissão para baixar temporariamente uma cópia dos materiais (informações ou software) no site Dra. Beatriz Galvão, apenas para visualização transitória pessoal e não comercial. Esta é a concessão de uma licença, não uma transferência de título.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">3. Isenção de Responsabilidade</h3>
+        <p class="mb-4">
+          Os materiais no site da Dra. Beatriz Galvão são fornecidos &apos;como estão&apos;. A Dra. Beatriz Galvão não oferece garantias, expressas ou implícitas, e, por este meio, isenta e nega todas as outras garantias, incluindo, sem limitação, garantias implícitas ou condições de comercialização, adequação a um fim específico ou não violação de propriedade intelectual ou outra violação de direitos.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">4. Limitações</h3>
+        <p class="mb-4">
+          Em nenhum caso a Dra. Beatriz Galvão ou seus fornecedores serão responsáveis por quaisquer danos (incluindo, sem limitação, danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de usar os materiais no site.
+        </p>
+        <h3 class="text-stone-800 font-serif text-xl mt-8 mb-4">5. Precisão dos Materiais</h3>
+        <p class="mb-4">
+          Os materiais exibidos no site podem incluir erros técnicos, tipográficos ou fotográficos. A Dra. Beatriz Galvão não garante que qualquer material em seu site seja preciso, completo ou atual. Podemos fazer alterações nos materiais contidos em nosso site a qualquer momento, sem aviso prévio.
+        </p>
+        <p class="text-stone-400 text-sm mt-10 italic">Última atualização: 21 de Maio de 2026.</p>
+      </div>
+      <div class="p-6 border-t border-stone-100 bg-stone-50/50 flex justify-end">
+        <button id="agree-terms-btn" class="bg-[#D7AB96] text-white px-8 py-3 rounded-full text-sm font-bold shadow-lg shadow-[#D7AB96]/20 hover:bg-[#c99881] transition-all">
+          Concordo
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lucide Icons Script -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    // Initialize icons
+    lucide.createIcons();
+
+    // Set current year
+    document.getElementById('current-year').innerText = new Date().getFullYear();
+
+    // Sticky Header Scroll Effect
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.classList.remove('bg-transparent');
+        header.classList.add('bg-white/80', 'backdrop-blur-md', 'shadow-sm', 'border-b', 'border-[#D7AB96]/10');
+      } else {
+        header.classList.add('bg-transparent');
+        header.classList.remove('bg-white/80', 'backdrop-blur-md', 'shadow-sm', 'border-b', 'border-[#D7AB96]/10');
+      }
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+      }
+    });
+
+    // Close Mobile Menu on Link Click
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Logo Edit Panel Toggle
+    const editLogoBtn = document.getElementById('edit-logo-btn');
+    const logoEditPanel = document.getElementById('logo-edit-panel');
+    const logoUrlInput = document.getElementById('logo-url-input');
+    const saveLogoBtn = document.getElementById('save-logo-btn');
+    const logoImg = document.getElementById('logo-img');
+
+    editLogoBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      logoEditPanel.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!logoEditPanel.contains(e.target) && e.target !== editLogoBtn) {
+        logoEditPanel.classList.add('hidden');
+      }
+    });
+
+    saveLogoBtn.addEventListener('click', () => {
+      const newUrl = logoUrlInput.value.trim();
+      if (newUrl) {
+        logoImg.src = newUrl;
+      }
+      logoEditPanel.classList.add('hidden');
+    });
+
+    // FAQ Accordion functionality
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach((item, index) => {
+      const btn = item.querySelector('.faq-btn');
+      const content = item.querySelector('.faq-content');
+      const iconContainer = item.querySelector('.faq-icon');
+
+      btn.addEventListener('click', () => {
+        // Check if currently open
+        const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+        // Close all items
+        faqItems.forEach(otherItem => {
+          otherItem.querySelector('.faq-content').style.maxHeight = '0px';
+          otherItem.querySelector('.faq-icon').innerHTML = '<i data-lucide="plus" class="text-[#D7AB96] w-5 h-5"></i>';
+        });
+
+        // Open clicked item if it was closed
+        if (!isOpen) {
+          content.style.maxHeight = content.scrollHeight + 'px';
+          iconContainer.innerHTML = '<i data-lucide="minus" class="text-[#D7AB96] w-5 h-5"></i>';
+        }
+
+        // Re-run lucide to render the new icons
+        lucide.createIcons();
+      });
+    });
+
+    // Modals Control
+    const privacyModal = document.getElementById('privacy-modal');
+    const termsModal = document.getElementById('terms-modal');
+
+    const openPrivacyBtn = document.getElementById('open-privacy-btn');
+    const openTermsBtn = document.getElementById('open-terms-btn');
+
+    const closePrivacyBtn = document.getElementById('close-privacy-btn');
+    const closeTermsBtn = document.getElementById('close-terms-btn');
+
+    const agreePrivacyBtn = document.getElementById('agree-privacy-btn');
+    const agreeTermsBtn = document.getElementById('agree-terms-btn');
+
+    const privacyBackdrop = document.getElementById('privacy-backdrop');
+    const termsBackdrop = document.getElementById('terms-backdrop');
+
+    // Open
+    openPrivacyBtn.addEventListener('click', () => privacyModal.classList.remove('hidden'));
+    openTermsBtn.addEventListener('click', () => termsModal.classList.remove('hidden'));
+
+    // Close Privacy
+    closePrivacyBtn.addEventListener('click', () => privacyModal.classList.add('hidden'));
+    agreePrivacyBtn.addEventListener('click', () => privacyModal.classList.add('hidden'));
+    privacyBackdrop.addEventListener('click', () => privacyModal.classList.add('hidden'));
+
+    // Close Terms
+    closeTermsBtn.addEventListener('click', () => termsModal.classList.add('hidden'));
+    agreeTermsBtn.addEventListener('click', () => termsModal.classList.add('hidden'));
+    termsBackdrop.addEventListener('click', () => termsModal.classList.add('hidden'));
+
+  </script>
+</body>
+</html>

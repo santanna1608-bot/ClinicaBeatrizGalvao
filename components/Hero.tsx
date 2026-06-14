@@ -23,7 +23,7 @@ export default function Hero() {
           
           <h1 id="hero-title" className="text-[3.8rem] md:text-[5.5rem] leading-[0.95] font-serif font-bold text-[#1A1A1A] mb-10 tracking-tight">
             Clínica Dra.<br />
-            Gizele Cabral:<br />
+            Beatriz Galvão:<br />
             <span className="italic font-medium text-[#D7AB96] block mt-2 relative">
               <span className="relative inline-block pb-0.5">
                 Harmonização &
@@ -43,7 +43,7 @@ export default function Hero() {
           
           <div className="flex flex-col sm:flex-row items-center gap-4">
             <a
-              href="https://wa.me/5521967630388"
+              href="https://wa.me/5521999999999"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#D7AB96] hover:bg-[#c99881] text-white px-10 py-5 rounded-full text-[13px] font-bold transition-all flex items-center justify-center gap-3 w-full sm:w-auto"
@@ -68,13 +68,11 @@ export default function Hero() {
         >
           <div className="relative h-full rounded-[60px] overflow-hidden shadow-2xl border-[16px] border-white ring-1 ring-stone-100 min-h-[500px]">
             <Image
-              src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHdPiCYvZTZuROhl2chUxZZyeBuhIo8S2vwgiI5e9THKZVdWLZJALXpDI0NKeZgMGsbYhXVF1Gy0VmdC2Ghf-tLVgz25f_H2zT7NTBXRf7Z8THTwpEx_FVDy-ndjWbHN_yWjX0=w1366-h645-k-no"
-              alt="Dra. Gizele Cabral"
+              src="/hero-dra-beatriz.png"
+              alt="Dra. Beatriz Galvão"
               fill
               className="object-cover"
               priority
-              unoptimized
-              referrerPolicy="no-referrer"
             />
           </div>
 

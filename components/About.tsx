@@ -25,13 +25,11 @@ export default function About() {
           >
             <div className="relative rounded-[40px] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.15)] flex-grow border-8 border-white ring-1 ring-stone-100 min-h-[500px]">
               <Image
-                src="https://lh3.googleusercontent.com/p/AF1QipMOvDCOVyhGCGQKFpBwqyXU88Id0b_Yss9utEvA=w1366-h645-k-no"
-                alt="Experiência Clínica Dra. Gizele Cabral"
+                src="/about-dra-beatriz.png"
+                alt="Experiência Clínica Dra. Beatriz Galvão"
                 fill
                 className="object-cover transition-transform duration-1000 group-hover:scale-105"
                 loading="lazy"
-                unoptimized
-                referrerPolicy="no-referrer"
               />
             </div>
             
@@ -54,14 +52,14 @@ export default function About() {
             
             <div className="space-y-10 text-stone-500 leading-relaxed max-w-xl">
               <p className="text-base font-medium text-stone-500/80">
-                Nossa missão é realçar sua beleza natural através de tratamentos estéticos avançados e personalizados. Na clínica da Dra. Gizele Cabral, entendemos que o autocuidado é o primeiro passo para o bem-estar e a elevação da autoestima.
+                Nossa missão é realçar sua beleza natural através de tratamentos estéticos avançados e personalizados. Na clínica da Dra. Beatriz Galvão, entendemos que o autocuidado é o primeiro passo para o bem-estar e a elevação da autoestima.
               </p>
               
               <div className="p-10 md:p-12 bg-[#FEF9F6] rounded-[32px] border-l-[4px] border-[#D7AB96] relative shadow-sm">
                 <p className="text-stone-800 text-xl font-serif italic leading-relaxed mb-6 block">
                   &quot;Trabalhamos com o que há de mais moderno na estética, mas nosso maior diferencial é o olhar humano e cuidadoso para cada detalhe.&quot;
                 </p>
-                <cite className="not-italic text-[10px] font-bold uppercase tracking-[0.25em] text-stone-400 block">— DRA. GIZELE CABRAL</cite>
+                <cite className="not-italic text-[10px] font-bold uppercase tracking-[0.25em] text-stone-400 block">— DRA. BEATRIZ GALVÃO</cite>
               </div>
 
               <p className="text-base font-medium text-stone-500/80">

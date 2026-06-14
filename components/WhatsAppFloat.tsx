@@ -6,7 +6,7 @@ import { MessageCircle } from 'lucide-react';
 export default function WhatsAppFloat() {
   return (
     <motion.a
-      href="https://wa.me/5521967630388"
+      href="https://wa.me/5521999999999"
       target="_blank"
       rel="noopener noreferrer"
       initial={{ opacity: 0, scale: 0.8, y: 20 }}

@@ -27,7 +27,7 @@ export default function Contact() {
                 <div>
                    <h4 className="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">LOCALIZAÇÃO</h4>
                    <p className="text-stone-400 text-[13px] leading-relaxed font-medium">
-                     R. Voluntários da Pátria, 45 - sala 1308<br />
+                     R. Voluntários da Pátria, 45<br />
                      Botafogo, Rio de Janeiro - RJ, 22270-000
                    </p>
                    <div className="mt-4 inline-flex items-center gap-2 bg-stone-50 px-3 py-1.5 rounded-lg border border-stone-100">
@@ -56,8 +56,8 @@ export default function Contact() {
                 <div>
                    <h4 className="font-bold text-[#D7AB96] text-[10px] uppercase tracking-[0.25em] mb-4">CANAIS</h4>
                    <p className="text-stone-400 text-[13px] leading-relaxed font-medium">
-                     WhatsApp: (21) 96763-0388<br />
-                     Instagram: @clinicagizelecabral
+                     WhatsApp: (21) 99999-9999<br />
+                     Instagram: @clinicabeatrizgalvao
                    </p>
                 </div>
               </div>
@@ -81,7 +81,7 @@ export default function Contact() {
             </div>
 
             <a
-              href="https://wa.me/5521967630388"
+              href="https://wa.me/5521999999999"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gradient-to-r from-[#D7AB96] to-[#c99881] hover:to-[#bc8b74] text-white flex items-center justify-center gap-3 w-full sm:w-[380px] py-6 rounded-2xl text-[13px] font-bold transition-all shadow-xl shadow-[#D7AB96]/20"
@@ -109,7 +109,7 @@ export default function Contact() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Localização Clínica Dra. Gizele Cabral"
+              title="Localização Clínica Dra. Beatriz Galvão"
               className="grayscale-[0.2] contrast-[1.1]"
             />
           </motion.div>

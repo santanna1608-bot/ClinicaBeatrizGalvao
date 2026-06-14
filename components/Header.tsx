@@ -17,7 +17,7 @@ const navLinks = [
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [logoUrl, setLogoUrl] = useState('https://lh3.googleusercontent.com/d/1YvagHRBLfN3FKw7NpTQMTV7Ge5X4t6Us');
+  const [logoUrl, setLogoUrl] = useState('https://lh3.googleusercontent.com/d/1ZTM3vPXqxo5lTO9GkgulBODKY93yslkh');
   const [showLogoInput, setShowLogoInput] = useState(false);
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function Header() {
               <div className="absolute inset-0 bg-[#D7AB96] rounded-full opacity-50" />
               <Image
                 src={logoUrl}
-                alt="Dra. Gizele Cabral Icon"
+                alt="Dra. Beatriz Galvão Icon"
                 fill
                 className="object-cover rounded-full border-2 border-[#D7AB96]/20"
                 unoptimized
@@ -57,7 +57,7 @@ export default function Header() {
             </div>
             <div className="flex flex-col">
               <span className="font-serif font-semibold text-xl tracking-tight text-[#1A1A1A] leading-none">
-                Dra. Gizele Cabral
+                Dra. Beatriz Galvão
               </span>
               <span className="text-[8px] font-bold tracking-[0.2em] uppercase text-[#D7AB96] mt-1.5 opacity-80">
                 ESTÉTICA & TRICOLOGIA
@@ -103,7 +103,7 @@ export default function Header() {
             ))}
           </div>
           <a
-            href="https://wa.me/5521967630388"
+            href="https://wa.me/5521999999999"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-[#D7AB96] hover:bg-[#c99881] text-white px-8 py-3.5 rounded-full text-[13px] font-bold transition-all shadow-lg shadow-[#D7AB96]/20"
@@ -144,7 +144,7 @@ export default function Header() {
                 </a>
               ))}
               <a
-                href="https://wa.me/5521967630388"
+                href="https://wa.me/5521999999999"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-[#D7AB96] text-white p-4 rounded-xl text-center font-bold shadow-lg shadow-[#D7AB96]/20 mt-2"

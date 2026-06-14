@@ -17,11 +17,11 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: 'Clínica Dra. Gizele Cabral | Harmonização & Terapia Capilar',
+  title: 'Clínica Dra. Beatriz Galvão | Harmonização & Terapia Capilar',
   description: 'Referência em Harmonização Facial e Terapia Capilar no Rio de Janeiro. Tratamentos personalizados com Ultraformer MPT e Lavieen em Botafogo.',
   keywords: ['Harmonização Facial Botafogo', 'Terapia Capilar RJ', 'Clínica Estética Rio de Janeiro', 'Ultraformer MPT Botafogo', 'Lavieen RJ'],
   icons: {
-    icon: 'https://lh3.googleusercontent.com/d/1YvagHRBLfN3FKw7NpTQMTV7Ge5X4t6Us',
+    icon: 'https://lh3.googleusercontent.com/d/1ZTM3vPXqxo5lTO9GkgulBODKY93yslkh',
   },
 };
 

@@ -7,32 +7,32 @@ import { Star } from 'lucide-react';
 const testimonials = [
   {
     name: "Anna Ribeiro",
-    text: "Gizele já cuida do meu rostinho há mais de 5 anos e eu confio demais no trabalho dela! O resultado sempre fica delicado e natural e o atendimento dela é impecável, sem falar na clínica que é um ambiente acolhedor e tem uma vista linda!",
+    text: "Beatriz já cuida do meu rostinho há mais de 5 anos e eu confio demais no trabalho dela! O resultado sempre fica delicado e natural e o atendimento dela é impecável, sem falar na clínica que é um ambiente acolhedor e tem uma vista linda!",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjV-zswviDSk4krfmO6m7OBDEMwAO9lbTNEgwynYQq_3ZYPXFhAa=w36-h36-p-rp-mo-br100",
   },
   {
     name: "Jéssica Dadalto",
-    text: "Gizele se mostra muito competente a atualizada em relação a tudo que se presta a fazer, transmitindo segurança em suas sugestões e na forma como realiza os procedimentos. A conheci pela internet e retornei após a primeira vez para novos procedimento por ter gostado do seu trabalho.",
+    text: "Beatriz se mostra muito competente e atualizada em relação a tudo que se presta a fazer, transmitindo segurança em suas sugestões e na forma como realiza os procedimentos. A conheci pela internet e retornei após a primeira vez para novos procedimento por ter gostado do seu trabalho.",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjX4FC0D1Ug2ddoeD_p0_ugk4s55TvShokdfC-smr4TW9KvcJCMa=w36-h36-p-rp-mo-ba2-br100",
   },
   {
     name: "Fatima Oliveira",
-    text: "Dra Gizele estou muito feliz com os resultados. Quero parabeniza-lá pela sua delicadeza, competência, e esse dom de esculpir a beleza com essas mãos de fadas. Me sentir super confortável com zero de dor. Melhor profissional que fui até hoje.",
+    text: "Dra Beatriz estou muito feliz com os resultados. Quero parabeniza-lá pela sua delicadeza, competência, e esse dom de esculpir a beleza com essas mãos de fadas. Me sentir super confortável com zero de dor. Melhor profissional que fui até hoje.",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjXGkq41B_nE-peKG6K3hf7QLzmSfDgchVpGjeRHC5kLo3gFZBgQ=w36-h36-p-rp-mo-br100",
   },
   {
     name: "Adélia Márcia Jorge",
-    text: "Minha experiência com a Dra Gizele, foi a melhor possível. Encontrei ela pela internet, mas me senti segura em suas mãos! O procedimento com Ultraformer MPT, correu maravilhosamente bem, suas mãos, são incrivelmente precisas.",
+    text: "Minha experiência com a Dra Beatriz, foi a melhor possível. Encontrei ela pela internet, mas me senti segura em suas mãos! O procedimento com Ultraformer MPT, correu maravilhosamente bem, suas mãos, são incrivelmente precisas.",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjWyE0lyjWLdhQdjV89SB0Rt7lFPdoU5bRZHJv6SsH8_OS-GB1WW=w36-h36-p-rp-mo-br100",
   },
   {
     name: "Ellen Andrade",
-    text: "Desde o primeiro momento, recebi um atendimento impecável. Doutora Gizele tirou todas as minhas dúvidas e recebi toda a assistência necessária. No dia em que realizei o procedimento estético, não foi diferente. Indico de olhos fechados!",
+    text: "Desde o primeiro momento, recebi um atendimento impecável. Doutora Beatriz tirou todas as minhas dúvidas e recebi toda a assistência necessária. No dia em que realizei o procedimento estético, não foi diferente. Indico de olhos fechados!",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjXqbjSRcA_rAagJawhHGrmNsOOkQIa7eaWgAogGMt1qcSFqd18N=w36-h36-p-rp-mo-br100",
   },
   {
     name: "Vinicius Saviano",
-    text: "Estou muito satisfeito com o resultado obtido no tratamento capilar que realizei com dra Gizele. Tudo muito organizado, atendimento impecável, consultório confortável, e o melhor de tudo, o resultado obtido. Super recomendo!",
+    text: "Estou muito satisfeito com o resultado obtido no tratamento capilar que realizei com dra Beatriz. Tudo muito organizado, atendimento impecável, consultório confortável, e o melhor de tudo, o resultado obtido. Super recomendo!",
     image: "https://lh3.googleusercontent.com/a-/ALV-UjXenTX38CNPMG6rNm1YX4utt2tbwUf4MuOwAfCD77MCWp4uhhdX9w=w36-h36-p-rp-mo-ba3-br100",
   }
 ];

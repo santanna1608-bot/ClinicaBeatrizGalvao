@@ -14,13 +14,13 @@ export default function Footer() {
     <footer className="bg-[#D7AB96] text-white py-24">
       <div className="container mx-auto px-4 md:px-12 grid lg:grid-cols-3 gap-16 lg:gap-24">
         <div>
-          <h3 className="font-serif italic font-medium text-3xl mb-8 tracking-tight">Dra. Gizele Cabral</h3>
+          <h3 className="font-serif italic font-medium text-3xl mb-8 tracking-tight">Dra. Beatriz Galvão</h3>
           <p className="text-white/90 text-sm leading-relaxed mb-12 max-w-sm font-medium">
             Especialista em Harmonização e Terapia Capilar com foco em resultados naturais e excelência tecnológica. Transformando vidas com arte e ciência no Rio de Janeiro.
           </p>
           <div className="flex gap-4">
             <a
-              href="https://www.facebook.com/dragizelecabral"
+              href="https://www.facebook.com/drabeatrizgalvao"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm"
@@ -29,7 +29,7 @@ export default function Footer() {
               <Facebook size={20} />
             </a>
             <a
-              href="https://www.instagram.com/clinicagizelecabral/"
+              href="https://www.instagram.com/clinicabeatrizgalvao/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm"
@@ -38,7 +38,7 @@ export default function Footer() {
               <Instagram size={20} />
             </a>
             <a
-              href="https://wa.me/5521967630388"
+              href="https://wa.me/5521999999999"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-white/20 transition-all shadow-sm"
@@ -87,7 +87,7 @@ export default function Footer() {
 
       <div className="container mx-auto px-4 md:px-12 mt-20 pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
            <p className="text-[9px] font-bold text-white/50 uppercase tracking-[0.15em]">
-              © {currentYear} DRA. GIZELE CABRAL. TODOS OS DIREITOS RESERVADOS.
+              © {currentYear} DRA. BEATRIZ GALVÃO. TODOS OS DIREITOS RESERVADOS.
            </p>
            <p className="text-[8px] font-bold text-white/40 uppercase tracking-[0.15em]">
               DESENVOLVIDO POR LF7 MARKETING E AUTOMAÇÕES
